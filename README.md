@@ -1,2 +1,2 @@
-# Aylin
+# Comunidad virtual
 comunidad virtual
